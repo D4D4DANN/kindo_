@@ -29,7 +29,7 @@
         <div class="container-fluid px-4">
             <a class="navbar-brand fw-bold d-flex align-items-center gap-2" href="{{ url('/') }}">
                 <i class="bi bi-box-seam-fill text-primary fs-4"></i>
-                <span>SysProducts</span>
+                <span>Kindo</span>
             </a>
             <button class="navbar-toggler" type="button" data-bs-toggle="collapse" data-bs-target="#navbarMain"
                 aria-controls="navbarMain" aria-expanded="false" aria-label="Toggle navigation">
@@ -203,7 +203,7 @@
         <div
             class="container-fluid px-4 d-flex flex-column flex-sm-row justify-content-between align-items-center text-muted small">
             <div>
-                &copy; {{ date('Y') }} <strong>SysProducts</strong>
+                &copy; {{ date('Y') }} <strong>Kindo</strong>
             </div>
             <div class="mt-2 mt-sm-0">
                 <span
